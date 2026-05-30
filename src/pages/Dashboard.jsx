@@ -13,7 +13,7 @@ function Dashboard() {
       {/* ── SIDEBAR ── */}
       <aside className="w-[210px] min-w-[210px] bg-[#f0f4fa] flex flex-col py-5 px-3.5 border-r border-[#dde4ef] gap-1.5">
         <div className="flex items-center gap-2.5 px-1.5 pb-4">
-          <img src={logo} className="w-[18px] h-[18px]" alt="" />
+          <img src={logo} className="w-[18px] h-[18px]" alt="PrecisionOS logo" />
           <div className="leading-tight">
             <div className="text-[13.5px] font-bold text-[#1a1d23]" style={{ letterSpacing: '-0.2px' }}>PrecisionOS</div>
             <div className="text-[10px] text-[#7a869a] font-normal">Digital Curator Mode</div>
@@ -27,37 +27,37 @@ function Dashboard() {
           New Project
         </button>
 
-        <a className="flex items-center gap-2.5 py-2 px-3 rounded-lg text-[13.5px] font-medium text-[#4b5563] cursor-pointer no-underline bg-white font-semibold shadow-[0_1px_4px_rgba(0,0,0,0.07)]">
+        <button className="flex items-center gap-2.5 py-2 px-3 rounded-lg text-[13.5px] font-medium text-[#4b5563] cursor-pointer no-underline bg-white font-semibold shadow-[0_1px_4px_rgba(0,0,0,0.07)] w-full bg-transparent border-none text-left">
           Dashboard
-        </a>
+        </button>
 
         <button onClick={() => navigate('/projects')} className="flex items-center gap-2.5 py-2 px-3 rounded-lg text-[13.5px] font-medium text-[#4b5563] cursor-pointer no-underline hover:bg-[#e2e8f3] hover:text-[#1a1d23] w-full bg-transparent border-none text-left">
           
           Projects
         </button>
 
-        <a className="flex items-center gap-2.5 py-2 px-3 rounded-lg text-[13.5px] font-medium text-[#4b5563] cursor-pointer no-underline hover:bg-[#e2e8f3] hover:text-[#1a1d23]">
+        <button className="flex items-center gap-2.5 py-2 px-3 rounded-lg text-[13.5px] font-medium text-[#4b5563] cursor-pointer no-underline hover:bg-[#e2e8f3] hover:text-[#1a1d23] w-full bg-transparent border-none text-left">
           
           Metrics
-        </a>
+        </button>
 
-        <a className="flex items-center gap-2.5 py-2 px-3 rounded-lg text-[13.5px] font-medium text-[#4b5563] cursor-pointer no-underline hover:bg-[#e2e8f3] hover:text-[#1a1d23]">
+        <button className="flex items-center gap-2.5 py-2 px-3 rounded-lg text-[13.5px] font-medium text-[#4b5563] cursor-pointer no-underline hover:bg-[#e2e8f3] hover:text-[#1a1d23] w-full bg-transparent border-none text-left">
           
           Clients
-        </a>
+        </button>
 
         <div className="flex-1"></div>
         <hr className="border-t border-dashed border-[#c9d3e0] my-2"/>
 
-        <a className="flex items-center gap-2.5 py-2 px-3 rounded-lg text-[13.5px] font-medium text-[#4b5563] cursor-pointer no-underline hover:bg-[#e2e8f3] hover:text-[#1a1d23]">
+        <button className="flex items-center gap-2.5 py-2 px-3 rounded-lg text-[13.5px] font-medium text-[#4b5563] cursor-pointer no-underline hover:bg-[#e2e8f3] hover:text-[#1a1d23] w-full bg-transparent border-none text-left">
           
           Support
-        </a>
+        </button>
 
-        <a className="flex items-center gap-2.5 py-2 px-3 rounded-lg text-[13.5px] font-medium text-[#4b5563] cursor-pointer no-underline hover:bg-[#e2e8f3] hover:text-[#1a1d23]">
+        <button className="flex items-center gap-2.5 py-2 px-3 rounded-lg text-[13.5px] font-medium text-[#4b5563] cursor-pointer no-underline hover:bg-[#e2e8f3] hover:text-[#1a1d23] w-full bg-transparent border-none text-left">
           
           Sign Out
-        </a>
+        </button>
       </aside>
 
       {/* ── MAIN ── */}
@@ -76,7 +76,7 @@ function Dashboard() {
               </svg>
             </div>
             <div className="w-[38px] h-[38px]  overflow-hidden border-2 border-white shadow-[0_0_0_1.5px_#dde4ef]">
-              <img src={icon} className="w-full h-full object-cover" alt="" />
+              <img src={icon} className="w-full h-full object-cover" alt="User avatar" />
             </div>
           </div>
         </div>
@@ -100,10 +100,10 @@ function Dashboard() {
 
               <div className="flex gap-3 mt-5">
                 <div className="flex-1 h-[105px] rounded-[11px] overflow-hidden relative">
-                  <img src={light} className="w-full h-full object-cover" alt="" />
+                  <img src={light} className="w-full h-full object-cover" alt="Lumière Atelier project preview" />
                 </div>
                 <div className="flex-1 h-[105px] rounded-[11px] overflow-hidden relative">
-                  <img src={phone} className="w-full h-full object-cover" alt="" />
+                  <img src={phone} className="w-full h-full object-cover" alt="Lumière Atelier mobile view" />
                   <div className="absolute bottom-2 right-2 bg-white/18 backdrop-blur-sm text-white text-[10.5px] font-semibold px-2.5 py-0.5 rounded-full border border-white/25">
                     65% Complete
                   </div>

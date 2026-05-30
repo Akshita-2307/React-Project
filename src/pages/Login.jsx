@@ -54,9 +54,9 @@ function Login() {
                                 <label htmlFor="password" className="text-[10px] font-semibold text-[#555570] uppercase" style={{ letterSpacing: '0.08em' }}>
                                     Password
                                 </label>
-                                <a href="#" className="text-[12px] text-[#2d52e0] no-underline hover:underline font-normal">
+                                <span className="text-[12px] text-[#2d52e0] no-underline font-normal cursor-pointer">
                                     Forgot Password?
-                                </a>
+                                </span>
                             </div>
                             <input
                                 type="password"

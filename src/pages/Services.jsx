@@ -11,7 +11,7 @@ function Services() {
         <div style={{ fontFamily: "'Inter', sans-serif", backgroundColor: '#F8FAFC' }}>
             <nav style={{ width: '100%' }}>
                 <div style={{ width: '100%', height: '80px', border: '1px solid black', display: 'flex', justifyContent: 'space-between' }}>
-                    <div style={{ fontWeight: 'bold', paddingLeft: '32px', paddingTop: '30px', paddingBottom: '32px', paddingRight: '35.97px', fontSize: 'medium' }}>PRESICION</div>
+                    <div style={{ fontWeight: 'bold', paddingLeft: '32px', paddingTop: '30px', paddingBottom: '32px', paddingRight: '35.97px', fontSize: 'medium' }}>PRECISION</div>
                     <div style={{ display: 'flex', paddingTop: '30px', gap: '40px' }}>
                         <Link to="/services" style={{ textDecoration: 'none', color: 'gray', fontWeight: 'bold' }}>Services</Link>
                         <Link to="/casestudy" style={{ textDecoration: 'none', color: 'gray', fontWeight: 'bold' }}>Case Study</Link>
@@ -59,13 +59,13 @@ function Services() {
                             </div>
                         </div>
                         <div>
-                            <img src={pen} alt="" style={{ width: '100%', borderRadius: '12px', height: '750px' }} />
+                            <img src={pen} alt="Script writing service" style={{ width: '100%', borderRadius: '12px', height: '750px' }} />
                         </div>
                     </div>
 
                     <div style={{ marginTop: '120px', display: 'grid', gridTemplateColumns: '1fr 1fr', columnGap: '60px', alignItems: 'center' }}>
                         <div style={{ width: '100%', borderRadius: '12px', height: '263px', marginTop: '10px', marginBottom: '10px' }}>
-                            <img src={videoEdit} alt="" style={{ width: '100%', height: '100%', borderRadius: '12px', objectFit: 'cover' }} />
+                            <img src={videoEdit} alt="Video editing service" style={{ width: '100%', height: '100%', borderRadius: '12px', objectFit: 'cover' }} />
                         </div>
                         <div>
                             <div style={{ fontSize: '12px', letterSpacing: '2px', color: '#6B7280' }}>02 / VISUALS</div>
@@ -133,7 +133,7 @@ function Services() {
                     </div>
                     <div style={{ marginTop: '50px', display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', columnGap: '40px' }}>
                         <div style={{ padding: '20px' }}>
-                            <img src={compass} alt="" style={{ marginBottom: '12px' }} />
+                            <img src={compass} alt="UX blueprinting icon" style={{ marginBottom: '12px' }} />
                             <div style={{ fontSize: '16px', fontWeight: 'bold' }}>UX Blueprinting</div>
                             <div style={{ marginTop: '6px', fontSize: '14px', color: '#6B7280' }}>
                                 Mapping journeys that eliminate friction
@@ -141,7 +141,7 @@ function Services() {
                             </div>
                         </div>
                         <div style={{ padding: '20px' }}>
-                            <img src={drawing} alt="" style={{ marginBottom: '12px' }} />
+                            <img src={drawing} alt="UI aesthetics icon" style={{ marginBottom: '12px' }} />
                             <div style={{ fontSize: '16px', fontWeight: 'bold' }}>UI Aesthetics</div>
                             <div style={{ marginTop: '6px', fontSize: '14px', color: '#6B7280' }}>
                                 Developing design systems that serve
@@ -150,7 +150,7 @@ function Services() {
                             </div>
                         </div>
                         <div style={{ padding: '20px' }}>
-                            <img src={idk} alt="" style={{ marginBottom: '12px' }} />
+                            <img src={idk} alt="Prototyping icon" style={{ marginBottom: '12px' }} />
                             <div style={{ fontSize: '16px', fontWeight: 'bold' }}>Prototyping</div>
                             <div style={{ marginTop: '6px', fontSize: '14px', color: '#6B7280' }}>
                                 High-fidelity interactive models that

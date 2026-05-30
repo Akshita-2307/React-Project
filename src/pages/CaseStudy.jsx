@@ -39,7 +39,7 @@ function CaseStudy() {
 
                     <div className="grid grid-cols-[1fr_1fr] gap-[60px]" style={{ marginTop: '60px' }}>
                         <div>
-                            <img src={worldMap} alt="" className="w-full rounded-[12px]" />
+                            <img src={worldMap} alt="Lumina Analytics data visualization dashboard" className="w-full rounded-[12px]" />
                             <div className="text-[#6B7280]" style={{ paddingTop: '30px' }}>UI/UX STRATEGY & DATA VIZ</div>
                             <div className="text-[45px] mt-[15px]">
                                 Lumina Analytics
@@ -50,7 +50,7 @@ function CaseStudy() {
                             </div>
                         </div>
                         <div style={{ marginTop: '85px' }}>
-                            <img src={black} alt="" className="w-full rounded-[12px]" />
+                            <img src={black} alt="Ethereal Watches e-commerce storefront" className="w-full rounded-[12px]" />
                             <div className="text-[#6B7280]" style={{ paddingTop: '30px' }}>E-COMMERCE EXPERIENCE</div>
                             <div className="text-[45px] mt-[15px]">
                                 Ethereal Watches
@@ -63,11 +63,11 @@ function CaseStudy() {
                     </div>
 
                     <div style={{ marginLeft: '105px', marginTop: '100px' }}>
-                        <img src={ninetyNine} alt="" />
+                        <img src={ninetyNine} alt="Client testimonial with 99th percentile satisfaction rating" />
                     </div>
 
                     <div className="flex" style={{ marginBottom: '10px', width: '750px' }}>
-                        <img src={clientPortrait} alt="" className="rounded-[10px]" style={{ paddingRight: '10px', marginBottom: '10px' }} />
+                        <img src={clientPortrait} alt="Portrait of Marcus Thorne, CEO of Lumière Digital" className="rounded-[10px]" style={{ paddingRight: '10px', marginBottom: '10px' }} />
                         <div className="text-[18px] text-[#131B2E] font-black leading-[1.5]" style={{ marginTop: '10px' }}>
                             "Precision didn't just deliver a website; they delivered a new
                             standard for our industry. Their intentional use of space and
@@ -81,7 +81,7 @@ function CaseStudy() {
 
                     <div className="grid grid-cols-[1fr_1fr] gap-[60px]" style={{ marginTop: '60px' }}>
                         <div>
-                            <img src={phone} alt="" className="w-full rounded-[12px]" />
+                            <img src={phone} alt="Velo Social mobile app interface" className="w-full rounded-[12px]" />
                             <div className="text-[#6B7280]" style={{ paddingTop: '30px' }}>PRODUCT</div>
                             <div className="text-[45px] mt-[15px]">
                                 Velo Social
@@ -92,7 +92,7 @@ function CaseStudy() {
                             </div>
                         </div>
                         <div style={{ marginTop: '85px' }}>
-                            <img src={caseImg} alt="" className="w-full rounded-[12px]" />
+                            <img src={caseImg} alt="Vertex Capital brand identity system" className="w-full rounded-[12px]" />
                             <div className="text-[#6B7280]" style={{ paddingTop: '30px' }}>BRAND IDENTITY</div>
                             <div className="text-[45px] mt-[15px]">
                                 Vertex Capital

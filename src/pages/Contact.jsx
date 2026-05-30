@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { useNavigate, Link } from 'react-router-dom'
 import email from '../assets/Contact-Us-img/email.png'
 import location from '../assets/Contact-Us-img/location.png'
@@ -7,6 +8,13 @@ import office from '../assets/Contact-Us-img/office.png'
 
 function Contact() {
     const navigate = useNavigate()
+    const [formData, setFormData] = useState({ fullName: '', email: '', service: '', message: '' })
+    const [submitted, setSubmitted] = useState(false)
+
+    const handleSubmit = (e) => {
+        e.preventDefault()
+        setSubmitted(true)
+    }
     return (
         <div className="bg-[#faf8ff]" style={{ fontFamily: "'Inter', sans-serif" }}>
             <nav className="w-full bg-[#F8FAFCCC]">
@@ -38,34 +46,43 @@ function Contact() {
                 <div className="w-[1395px] grid grid-cols-[2fr_1fr] gap-[60px]">
                     <div className="flex flex-col gap-[25px]">
                         <div className="bg-white h-[604px] w-[890px] pt-[36px] px-[36px] pb-[10px] rounded-[12px]">
+                            {submitted ? (
+                                <div className="flex flex-col items-center justify-center h-full text-center">
+                                    <div className="text-[24px] font-bold text-[#005A3C] mb-4">Brief Submitted</div>
+                                    <p className="text-[#6B7280]">We'll review your vision and get back to you within 48 hours.</p>
+                                </div>
+                            ) : (
+                            <form onSubmit={handleSubmit}>
                             <div className="grid grid-cols-2 gap-[25px] mb-[25px]">
                                 <div className="flex flex-col">
-                                    <label className="text-[12px] tracking-[2px] mb-2 text-[#6B7280]">FULL NAME</label>
-                                    <input type="text" placeholder="John Doe" className="h-[55px] rounded-[8px] border border-[#D1D5DB] pl-[18px] bg-[#eaedff]" />
+                                    <label htmlFor="fullName" className="text-[12px] tracking-[2px] mb-2 text-[#6B7280]">FULL NAME</label>
+                                    <input type="text" id="fullName" placeholder="John Doe" value={formData.fullName} onChange={(e) => setFormData({ ...formData, fullName: e.target.value })} className="h-[55px] rounded-[8px] border border-[#D1D5DB] pl-[18px] bg-[#eaedff]" required />
                                 </div>
                                 <div className="flex flex-col">
-                                    <label className="text-[12px] tracking-[2px] mb-2 text-[#6B7280]">EMAIL ADDRESS</label>
-                                    <input type="email" placeholder="john@company.com" className="h-[55px] rounded-[8px] border border-[#D1D5DB] pl-[18px] bg-[#eaedff]" />
+                                    <label htmlFor="contactEmail" className="text-[12px] tracking-[2px] mb-2 text-[#6B7280]">EMAIL ADDRESS</label>
+                                    <input type="email" id="contactEmail" placeholder="john@company.com" value={formData.email} onChange={(e) => setFormData({ ...formData, email: e.target.value })} className="h-[55px] rounded-[8px] border border-[#D1D5DB] pl-[18px] bg-[#eaedff]" required />
                                 </div>
                             </div>
                             <div className="flex flex-col mb-[25px]">
-                                <label className="text-[12px] tracking-[2px] mb-2 text-[#6B7280]">SERVICE OF INTEREST</label>
-                                <input type="text" placeholder="Digital Strategy" className="h-[55px] rounded-[8px] border border-[#D1D5DB] pl-[18px] bg-[#eaedff]" />
+                                <label htmlFor="service" className="text-[12px] tracking-[2px] mb-2 text-[#6B7280]">SERVICE OF INTEREST</label>
+                                <input type="text" id="service" placeholder="Digital Strategy" value={formData.service} onChange={(e) => setFormData({ ...formData, service: e.target.value })} className="h-[55px] rounded-[8px] border border-[#D1D5DB] pl-[18px] bg-[#eaedff]" />
                             </div>
                             <div className="flex flex-col mb-[25px]">
-                                <label className="text-[12px] tracking-[2px] mb-2 text-[#6B7280]">YOUR MESSAGE</label>
-                                <textarea placeholder="Tell us about your vision..." className="h-[160px] rounded-[8px] border border-[#D1D5DB] p-[18px] bg-[#eaedff]" />
+                                <label htmlFor="message" className="text-[12px] tracking-[2px] mb-2 text-[#6B7280]">YOUR MESSAGE</label>
+                                <textarea id="message" placeholder="Tell us about your vision..." value={formData.message} onChange={(e) => setFormData({ ...formData, message: e.target.value })} className="h-[160px] rounded-[8px] border border-[#D1D5DB] p-[18px] bg-[#eaedff]" required />
                             </div>
-                            <div className="w-[160px] h-[50px] bg-gradient-to-b from-[#003EC7] to-[#0052FF] text-white flex items-center justify-center rounded-[10px] font-bold mt-[25px] cursor-pointer hover:opacity-90">
+                            <button type="submit" className="w-[160px] h-[50px] bg-gradient-to-b from-[#003EC7] to-[#0052FF] text-white flex items-center justify-center rounded-[10px] font-bold mt-[25px] cursor-pointer hover:opacity-90">
                                 Send Brief
-                            </div>
+                            </button>
+                            </form>
+                            )}
                         </div>
                     </div>
                     <div className="flex flex-col gap-[25px]">
                         <div className="flex flex-col gap-[28px] p-8 bg-[#f0f0fa] rounded-[16px] max-w-[400px] w-full">
                             <div className="flex items-start gap-4">
                                 <div className="w-16 h-16 min-w-16 rounded-[12px] flex items-center justify-center">
-                                    <img src={email} width="40" height="40" alt="" />
+                                    <img src={email} width="40" height="40" alt="Email icon" />
                                 </div>
                                 <div className="flex flex-col gap-1 min-h-[64px] justify-center">
                                     <p className="text-base font-semibold text-[#131B2E]">Email Us</p>
@@ -74,7 +91,7 @@ function Contact() {
                             </div>
                             <div className="flex items-start gap-4">
                                 <div className="w-16 h-16 min-w-16 rounded-[12px] flex items-center justify-center">
-                                    <img src={location} width="40" height="40" alt="" />
+                                    <img src={location} width="40" height="40" alt="Location icon" />
                                 </div>
                                 <div className="flex flex-col gap-1 min-h-[64px] justify-center">
                                     <p className="text-base font-semibold text-[#131B2E]">Our Studio</p>
@@ -83,7 +100,7 @@ function Contact() {
                             </div>
                             <div className="flex items-start gap-4">
                                 <div className="w-16 h-16 min-w-16 rounded-[12px] flex items-center justify-center">
-                                    <img src={call} width="40" height="40" alt="" />
+                                    <img src={call} width="40" height="40" alt="Phone icon" />
                                 </div>
                                 <div className="flex flex-col gap-1 min-h-[64px] justify-center">
                                     <p className="text-base font-semibold text-[#131B2E]">Voice</p>
@@ -101,7 +118,7 @@ function Contact() {
                 </div>
             </section>
             <section className="w-full h-[600px]">
-                <img src={map} alt="" className="pt-5 pb-5 pl-[50px]" height="600" width="1450" />
+                <img src={map} alt="Office location map" className="pt-5 pb-5 pl-[50px]" height="600" width="1450" />
             </section>
             <section className="w-full h-[140px] bg-[#F8FAFC] flex justify-center items-center">
                 <div className="w-[1395px] flex justify-between items-center">

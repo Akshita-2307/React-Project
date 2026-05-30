@@ -10,7 +10,7 @@ function Footer() {
                     <div>Services</div>
                     <div>Case Studies</div>
                     <div>Privacy</div>
-                    <div>Terms</div>s
+                    <div>Terms</div>
                 </div>
             </div>
         </section>

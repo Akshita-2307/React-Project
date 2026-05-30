@@ -23,7 +23,7 @@ function Expertise() {
                 <div style={{ width: '100%', height: '639px', display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gridTemplateRows: 'repeat(7, 1fr)', rowGap: '30px', columnGap: '30px' }}>
 
                     <div style={{ backgroundColor: '#F2F3FF', gridRow: '1 / 4', padding: '30px', borderRadius: '12px' }}>
-                        <img src={icon1} style={{ marginTop: '30px', marginBottom: '15px' }} alt="" />
+                        <img src={icon1} style={{ marginTop: '30px', marginBottom: '15px' }} alt="Script writing icon" />
                         <h3 style={{ marginBottom: '15px', fontFamily: "'Manrope', sans-serif", fontWeight: 500, fontSize: '25px' }}>Script Writing</h3>
                         <p style={{ color: '#434656' }}>
                             Articulating the core narrative of your brand
@@ -33,7 +33,7 @@ function Expertise() {
                     </div>
 
                     <div style={{ backgroundColor: '#F2F3FF', gridRow: '4 / 7', padding: '30px', borderRadius: '12px' }}>
-                        <img src={icon2} style={{ marginTop: '30px', marginBottom: '15px' }} alt="" />
+                        <img src={icon2} style={{ marginTop: '30px', marginBottom: '15px' }} alt="Video editing icon" />
                         <h3 style={{ marginBottom: '15px', fontFamily: "'Manrope', sans-serif", fontWeight: 500, fontSize: '25px' }}>Video Editing</h3>
                         <p style={{ color: '#434656' }}>
                             High-end post-production that maintains the
@@ -42,7 +42,7 @@ function Expertise() {
                     </div>
 
                     <div style={{ backgroundColor: '#F2F3FF', gridColumn: '2 / 3', gridRow: '2 / 5', padding: '30px', borderRadius: '12px' }}>
-                        <img src={icon3} style={{ marginTop: '30px', marginBottom: '15px' }} alt="" />
+                        <img src={icon3} style={{ marginTop: '30px', marginBottom: '15px' }} alt="Digital marketing icon" />
                         <h3 style={{ marginBottom: '15px', fontFamily: "'Manrope', sans-serif", fontWeight: 500, fontSize: '25px' }}>Digital Marketing</h3>
                         <p style={{ color: '#434656' }}>
                             Omnichannel strategies that place your
@@ -51,7 +51,7 @@ function Expertise() {
                     </div>
 
                     <div style={{ backgroundColor: '#F2F3FF', gridColumn: '2 / 3', gridRow: '5 / 8', padding: '30px', borderRadius: '12px' }}>
-                        <img src={icon4} style={{ marginTop: '30px', marginBottom: '15px' }} alt="" />
+                        <img src={icon4} style={{ marginTop: '30px', marginBottom: '15px' }} alt="Performance icon" />
                         <h3 style={{ marginBottom: '15px', fontFamily: "'Manrope', sans-serif", fontWeight: 500, fontSize: '25px' }}>Performance</h3>
                         <p style={{ color: '#434656' }}>
                             Data-driven scaling that respects the
@@ -60,7 +60,7 @@ function Expertise() {
                     </div>
 
                     <div style={{ backgroundColor: '#F2F3FF', gridColumn: '3 / 4', gridRow: '1 / 8', padding: '30px', borderRadius: '12px' }}>
-                        <img src={icon5} style={{ paddingTop: '170px' }} alt="" />
+                        <img src={icon5} style={{ paddingTop: '170px' }} alt="Product design icon" />
                         <h3 style={{ marginBottom: '15px', fontFamily: "'Manrope', sans-serif", fontWeight: 500, fontSize: '25px' }}>Product Design</h3>
                         <p style={{ color: '#434656', paddingBottom: '20px' }}>
                             Architecting digital ecosystems that prioritize

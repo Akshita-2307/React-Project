@@ -15,11 +15,11 @@ function CaseStudies() {
 
         <div className="grid grid-cols-2 grid-rows-7 gap-[30px] mt-[30px]" style={{ columnGap: '90px', height: '995px' }}>
           <div className="[grid-row:1/6] [grid-column:1/2]">
-            <img src={couch} className="w-full h-full" alt="" />
+            <img src={couch} className="w-full h-full" alt="Lumière Atelier case study" />
           </div>
 
           <div className="[grid-row:2/7] [grid-column:2/3]">
-            <img src={shelves} className="w-full h-full" alt="" />
+            <img src={shelves} className="w-full h-full" alt="Kinetic Retail case study" />
           </div>
 
           <div className="[grid-row:6/7] [grid-column:1/2]">

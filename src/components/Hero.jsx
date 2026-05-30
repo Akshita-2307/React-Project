@@ -31,10 +31,10 @@ function Hero() {
         </div>
         <div className="relative w-full h-full">
           <div className="absolute z-10 overflow-hidden rounded-[20px]" style={{ top: '1px', right: '31px', width: '460px', height: '588px', transform: 'rotate(2deg)' }}>
-            <img src={stack2} className="w-full h-full object-cover block" alt="" />
+            <img src={stack2} className="w-full h-full object-cover block" alt="Brand showcase image" />
           </div>
           <div className="absolute z-20 overflow-hidden rounded-[20px]" style={{ top: '-2px', right: '60px', width: '481px', height: '635px' }}>
-            <img src={stack1} className="w-full h-full object-cover block" alt="" />
+            <img src={stack1} className="w-full h-full object-cover block" alt="Featured brand project" />
           </div>
         </div>
       </div>

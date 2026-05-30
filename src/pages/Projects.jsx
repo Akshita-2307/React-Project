@@ -28,7 +28,7 @@ function Projects() {
       <aside className="w-[210px] min-w-[210px] bg-[#f0f4fa] flex flex-col py-5 px-3.5 border-r border-[#dde4ef] gap-1.5">
         <div className="flex items-center gap-2.5 px-1.5 pb-4">
           <div className="w-9 h-9 rounded-lg flex items-center justify-center overflow-hidden">
-            <img src={logo} className="w-[18px] h-[18px]" alt="" />
+            <img src={logo} className="w-[18px] h-[18px]" alt="PrecisionOS logo" />
           </div>
           <div className="leading-tight">
             <div className="text-[13.5px] font-bold text-[#1a1d23]" style={{ letterSpacing: '-0.2px' }}>PrecisionOS</div>
@@ -86,7 +86,7 @@ function Projects() {
               </svg>
             </div>
             <div className="w-[38px] h-[38px]  bg-[#c7d2e2] flex items-center justify-center overflow-hidden border-2 border-white shadow-[0_0_0_1.5px_#dde4ef]">
-              <img src={icon} className="w-full h-full object-cover" alt="" />
+              <img src={icon} className="w-full h-full object-cover" alt="User avatar" />
             </div>
           </div>
         </div>
